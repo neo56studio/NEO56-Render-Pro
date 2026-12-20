@@ -1,0 +1,37 @@
+# Gradle / Android build
+.gradle/
+build/
+app/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# APK / bundle hasil build
+*.apk
+*.aab
+*.ap_
+
+# Keystore & rahasia — JANGAN pernah commit
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+*.pem
+*.key
+.env
+.env.*
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Log & file sementara
+*.log
+*.hprof
+.kotlin/
